@@ -546,12 +546,15 @@ const dynamicStyles = document.createElement('style');
 dynamicStyles.textContent = `
     .nav-actions.mobile-visible {
         display: flex !important;
+        flex-direction: column;
+        gap: 0.75rem;
         margin-top: 1.5rem;
         justify-content: center;
         width: 100%;
     }
     
-    .nav-actions.mobile-visible .btn-contact {
+    .nav-actions.mobile-visible .btn-contact,
+    .nav-actions.mobile-visible .btn-resume {
         width: 100%;
         justify-content: center;
     }
